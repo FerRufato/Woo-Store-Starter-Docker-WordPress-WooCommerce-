@@ -1,0 +1,15 @@
+# Arquivos do WordPress gerados pelo Docker
+wp_data/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Arquivos do sistema operacional
+.idea/
+.vscode/
